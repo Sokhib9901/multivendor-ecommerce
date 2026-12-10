@@ -8,7 +8,6 @@ import { VendorsModule } from './modules/vendors/vendors.module.js';
 import { ProductsModule } from './modules/products/products.module.js';
 import { CartModule } from './modules/cart/cart.module.js';
 import { OrdersModule } from './modules/orders/orders.module.js';
-import { AdminModule } from './modules/admin/admin.module.js';
 
 @Module({
   imports: [
@@ -19,7 +18,6 @@ import { AdminModule } from './modules/admin/admin.module.js';
     ProductsModule,
     CartModule,
     OrdersModule,
-    AdminModule,
   ],
   controllers: [AppController],
   providers: [AppService],

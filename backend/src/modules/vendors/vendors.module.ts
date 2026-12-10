@@ -4,6 +4,7 @@ import { VendorsService } from './vendors.service.js';
 
 @Module({
   controllers: [VendorsController],
-  providers: [VendorsService]
+  providers: [VendorsService],
+  exports: [VendorsService],
 })
 export class VendorsModule {}

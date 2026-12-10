@@ -4,6 +4,7 @@ import { CartService } from './cart.service.js';
 
 @Module({
   controllers: [CartController],
-  providers: [CartService]
+  providers: [CartService],
+  exports: [CartService],
 })
 export class CartModule {}
